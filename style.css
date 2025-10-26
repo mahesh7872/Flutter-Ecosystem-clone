@@ -1,0 +1,449 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+htlm,
+body {
+  width: 100%;
+  font-family: Roboto, sans-serif, google sans;
+}
+htlm .container,
+body .container {
+  width: 100%;
+}
+htlm .container header,
+body .container header {
+  position: fixed;
+  background-color: white;
+  height: 86px;
+  color: black;
+  width: 100%;
+  padding: 2rem;
+}
+htlm .container header .logo1,
+body .container header .logo1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+htlm .container header .logo1 img,
+body .container header .logo1 img {
+  height: 1.8rem;
+}
+htlm .container header .logo1 i,
+body .container header .logo1 i {
+  font-size: 1.4rem;
+}
+htlm .container main .view1,
+body .container main .view1 {
+  background: linear-gradient(rgb(201, 201, 250), white, rgb(255, 232, 232));
+}
+htlm .container main .view1 .hero,
+body .container main .view1 .hero {
+  display: flex;
+  gap: 3rem;
+  flex-direction: column;
+  padding: 3rem;
+}
+htlm .container main .view1 .hero img,
+body .container main .view1 .hero img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+htlm .container main .view1 .hero h1,
+body .container main .view1 .hero h1 {
+  font-size: 3rem;
+}
+htlm .container main .view1 h3,
+body .container main .view1 h3 {
+  padding: 1rem 3rem;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 2.1rem;
+}
+@media (min-width: 900px) {
+  htlm .container main .view1 .hero,
+  body .container main .view1 .hero {
+    width: -moz-min-content;
+    width: min-content;
+    padding-top: 6rem;
+    display: flex;
+    flex-direction: row;
+    gap: 6rem;
+    justify-content: space-between;
+  }
+  htlm .container main .view1 h3,
+  body .container main .view1 h3 {
+    padding: 1.5rem 3rem;
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 2.1rem;
+  }
+}
+htlm .container main .view2,
+body .container main .view2 {
+  padding: 2rem;
+}
+htlm .container main .view2 .box,
+body .container main .view2 .box {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+htlm .container main .view2 .box img,
+body .container main .view2 .box img {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+htlm .container main .view2 .box hr,
+body .container main .view2 .box hr {
+  margin: 1.5rem 0.2rem;
+  border-top: 3px solid rgb(229, 228, 228);
+}
+htlm .container main .view2 .box h3,
+body .container main .view2 .box h3 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 550;
+}
+htlm .container main .view2 .box p,
+body .container main .view2 .box p {
+  font-size: 1.2rem;
+  color: rgb(116, 114, 114);
+}
+@media (min-width: 750px) {
+  htlm .container main .view2,
+  body .container main .view2 {
+    overflow: scroll;
+    display: flex;
+    flex-direction: row;
+  }
+}
+htlm .container main .view3,
+htlm .container main .view4,
+htlm .container main .view5,
+htlm .container main .view6,
+body .container main .view3,
+body .container main .view4,
+body .container main .view5,
+body .container main .view6 {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+htlm .container main .view3 .pic img,
+htlm .container main .view4 .pic img,
+htlm .container main .view5 .pic img,
+htlm .container main .view6 .pic img,
+body .container main .view3 .pic img,
+body .container main .view4 .pic img,
+body .container main .view5 .pic img,
+body .container main .view6 .pic img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+htlm .container main .view3 .mix,
+htlm .container main .view4 .mix,
+htlm .container main .view5 .mix,
+htlm .container main .view6 .mix,
+body .container main .view3 .mix,
+body .container main .view4 .mix,
+body .container main .view5 .mix,
+body .container main .view6 .mix {
+  padding: 0 20px;
+  width: 100%;
+  gap: 1.3rem;
+  display: flex;
+  flex-direction: column;
+}
+htlm .container main .view3 .mix h4,
+htlm .container main .view4 .mix h4,
+htlm .container main .view5 .mix h4,
+htlm .container main .view6 .mix h4,
+body .container main .view3 .mix h4,
+body .container main .view4 .mix h4,
+body .container main .view5 .mix h4,
+body .container main .view6 .mix h4 {
+  font-size: 1.45rem;
+  font-weight: 450;
+}
+htlm .container main .view3 .mix h1,
+htlm .container main .view4 .mix h1,
+htlm .container main .view5 .mix h1,
+htlm .container main .view6 .mix h1,
+body .container main .view3 .mix h1,
+body .container main .view4 .mix h1,
+body .container main .view5 .mix h1,
+body .container main .view6 .mix h1 {
+  font-size: 4rem;
+  font-weight: 600;
+}
+htlm .container main .view3 .mix p,
+htlm .container main .view4 .mix p,
+htlm .container main .view5 .mix p,
+htlm .container main .view6 .mix p,
+body .container main .view3 .mix p,
+body .container main .view4 .mix p,
+body .container main .view5 .mix p,
+body .container main .view6 .mix p {
+  font-size: 1.2rem;
+  color: rgb(116, 114, 114);
+}
+htlm .container main .view3 .mix .btns,
+htlm .container main .view4 .mix .btns,
+htlm .container main .view5 .mix .btns,
+htlm .container main .view6 .mix .btns,
+body .container main .view3 .mix .btns,
+body .container main .view4 .mix .btns,
+body .container main .view5 .mix .btns,
+body .container main .view6 .mix .btns {
+  margin-bottom: 2rem;
+  padding: 10px 0px;
+  display: flex;
+}
+htlm .container main .view3 .mix .btns #btn,
+htlm .container main .view4 .mix .btns #btn,
+htlm .container main .view5 .mix .btns #btn,
+htlm .container main .view6 .mix .btns #btn,
+body .container main .view3 .mix .btns #btn,
+body .container main .view4 .mix .btns #btn,
+body .container main .view5 .mix .btns #btn,
+body .container main .view6 .mix .btns #btn {
+  color: blue;
+  background-color: transparent;
+  font-size: 1rem;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid blue;
+}
+htlm .container main .view3 .mix .btns #para,
+htlm .container main .view4 .mix .btns #para,
+htlm .container main .view5 .mix .btns #para,
+htlm .container main .view6 .mix .btns #para,
+body .container main .view3 .mix .btns #para,
+body .container main .view4 .mix .btns #para,
+body .container main .view5 .mix .btns #para,
+body .container main .view6 .mix .btns #para {
+  background-color: transparent;
+  font-size: 1rem;
+  padding: 8px 15px;
+  border: none;
+  text-wrap-style: none;
+}
+htlm .container main .view3 .mix .btns #btn:hover,
+htlm .container main .view4 .mix .btns #btn:hover,
+htlm .container main .view5 .mix .btns #btn:hover,
+htlm .container main .view6 .mix .btns #btn:hover,
+body .container main .view3 .mix .btns #btn:hover,
+body .container main .view4 .mix .btns #btn:hover,
+body .container main .view5 .mix .btns #btn:hover,
+body .container main .view6 .mix .btns #btn:hover {
+  background-color: blue;
+  color: white;
+}
+@media (min-width: 750px) {
+  htlm .container main .view3,
+  htlm .container main .view4,
+  htlm .container main .view5,
+  htlm .container main .view6,
+  body .container main .view3,
+  body .container main .view4,
+  body .container main .view5,
+  body .container main .view6 {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+  }
+}
+htlm .container main .view4,
+body .container main .view4 {
+  background: linear-gradient(white, rgb(248, 221, 208));
+}
+htlm .container main .view4 #btn2,
+body .container main .view4 #btn2 {
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-bottom: 2rem;
+  border-radius: 1.5rem;
+  border: none;
+  font-size: 1rem;
+  background-color: blue;
+  color: #fff;
+  padding: 10px 10px;
+}
+htlm .container main .view5 #btn3,
+body .container main .view5 #btn3 {
+  width: -moz-fit-content;
+  width: fit-content;
+  color: blue;
+  background-color: transparent;
+  font-size: 1rem;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid blue;
+}
+htlm .container main #btn3:hover,
+body .container main #btn3:hover {
+  background-color: blue;
+  color: white;
+}
+htlm .container main .view6,
+body .container main .view6 {
+  background: linear-gradient(rgb(224, 247, 255), rgb(255, 240, 222));
+}
+htlm .container main .view6 #btn4,
+body .container main .view6 #btn4 {
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-bottom: 2rem;
+  border-radius: 1.5rem;
+  border: none;
+  font-size: 1rem;
+  background-color: blue;
+  color: #fff;
+  padding: 10px 10px;
+}
+htlm .container main .viewlast,
+body .container main .viewlast {
+  margin: 2rem 4rem;
+  background-image: url("./img8.png");
+  width: min-height;
+  border-radius: 15%;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 5rem;
+  gap: 3rem;
+}
+htlm .container main .viewlast h2,
+body .container main .viewlast h2 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+htlm .container main .viewlast .btn #btn,
+body .container main .viewlast .btn #btn {
+  color: blue;
+  background-color: transparent;
+  font-size: 1rem;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid blue;
+}
+htlm .container main .viewlast .btn #para,
+body .container main .viewlast .btn #para {
+  background-color: transparent;
+  font-size: 1rem;
+  padding: 8px 15px;
+  border: none;
+  text-wrap-style: none;
+}
+htlm .container main .viewlast .btn #btn:hover,
+body .container main .viewlast .btn #btn:hover {
+  background-color: blue;
+  color: white;
+}
+htlm .container footer,
+body .container footer {
+  background: linear-gradient();
+  background-color: rgb(239, 237, 237);
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 1rem 5%;
+}
+htlm .container footer .footertop img,
+body .container footer .footertop img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  height: 1.7rem;
+  margin-bottom: 2rem;
+}
+htlm .container footer .footersec,
+body .container footer .footersec {
+  display: flex;
+  flex-direction: column;
+  gap: 2.8rem;
+}
+htlm .container footer .footersec section1,
+htlm .container footer .footersec section2,
+htlm .container footer .footersec section3,
+body .container footer .footersec section1,
+body .container footer .footersec section2,
+body .container footer .footersec section3 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+htlm .container footer .footersec section1 a,
+htlm .container footer .footersec section2 a,
+htlm .container footer .footersec section3 a,
+body .container footer .footersec section1 a,
+body .container footer .footersec section2 a,
+body .container footer .footersec section3 a {
+  color: rgb(100, 99, 99);
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 450;
+}
+htlm .container footer .footersec section1 a:hover,
+htlm .container footer .footersec section2 a:hover,
+htlm .container footer .footersec section3 a:hover,
+body .container footer .footersec section1 a:hover,
+body .container footer .footersec section2 a:hover,
+body .container footer .footersec section3 a:hover {
+  text-decoration: underline;
+  color: rgb(4, 190, 252);
+}
+htlm .container footer .fbottom section4 .footerpara,
+htlm .container footer .fbottom section5 .footerpara,
+body .container footer .fbottom section4 .footerpara,
+body .container footer .fbottom section5 .footerpara {
+  text-align: center;
+  padding-bottom: 1rem;
+}
+htlm .container footer .fbottom section4 ul,
+htlm .container footer .fbottom section5 ul,
+body .container footer .fbottom section4 ul,
+body .container footer .fbottom section5 ul {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.2rem;
+}
+htlm .container footer .fbottom section4 ul li,
+htlm .container footer .fbottom section5 ul li,
+body .container footer .fbottom section4 ul li,
+body .container footer .fbottom section5 ul li {
+  list-style: none;
+  cursor: pointer;
+}
+@media (min-width: 750px) {
+  htlm .container footer .footertop,
+  body .container footer .footertop {
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+  }
+  htlm .container footer .footertop .footersec,
+  body .container footer .footertop .footersec {
+    justify-content: flex-end;
+    display: flex;
+    flex-direction: row;
+  }
+  htlm .container footer .footertop .fbottom section4 ul, htlm .container footer .footertop .fbottom section5 ul,
+  body .container footer .footertop .fbottom section4 ul,
+  body .container footer .footertop .fbottom section5 ul {
+    justify-content: start;
+    display: flex;
+    flex-direction: row;
+  }
+}/*# sourceMappingURL=style.css.map */
